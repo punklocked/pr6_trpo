@@ -18,3 +18,4 @@ C:\Users\Eblan\Desktop\pr6_trpo\obj\Debug\net8.0-windows\refint\pr6_trpo.dll
 C:\Users\Eblan\Desktop\pr6_trpo\obj\Debug\net8.0-windows\pr6_trpo.pdb
 C:\Users\Eblan\Desktop\pr6_trpo\obj\Debug\net8.0-windows\pr6_trpo.genruntimeconfig.cache
 C:\Users\Eblan\Desktop\pr6_trpo\obj\Debug\net8.0-windows\ref\pr6_trpo.dll
+C:\Users\Eblan\Desktop\pr6_trpo\obj\Debug\net8.0-windows\pr6_trpo.sourcelink.json

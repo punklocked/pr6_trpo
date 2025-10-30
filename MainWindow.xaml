@@ -6,22 +6,23 @@
         xmlns:local="clr-namespace:pr6_trpo"
         mc:Ignorable="d"
         Title="Регистрация нового пользователя" Height="600" Width="500">
-    <DockPanel>
+    <Grid>
 
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="600"/>
+        </Grid.RowDefinitions>
+        
         <!-- Верхнее меню -->
-        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Background="CornflowerBlue" Height="50">
+        <DockPanel Grid.Row="0" Background="CornflowerBlue" Height="50">
             <Button Content="Главная" Width="100" Margin="10"/>
             <Button Content="Профиль" Width="100" Margin="10"/>
             <Button Content="Настройки" Width="100" Margin="10"/>
             <Button Content="Помощь" Width="100" Margin="10"/>
-        </StackPanel>
-
-        <Border DockPanel.Dock="Bottom" Background="DarkGray" Height="30">
-            <TextBlock Text="Готово" VerticalAlignment="Center" Margin="10,0,0,0"/>
-        </Border>
+        </DockPanel>
 
         <!-- Все остальное -->
-        <Grid>
+        <Grid Grid.Row="1">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="200" />
                 <ColumnDefinition Width="300" />
@@ -30,7 +31,7 @@
             <Grid.RowDefinitions>
                 <RowDefinition Height="350" />
                 <RowDefinition Height="100" />
-                <RowDefinition Height="50" />
+                <RowDefinition Height="145" />
             </Grid.RowDefinitions>
 
             <!-- Левая часть -->
@@ -84,20 +85,24 @@
             </StackPanel>
 
             <!-- Подсказки -->
-            <Border Grid.Row="1" Grid.ColumnSpan="2" Background="LightGray" Margin="10, 0, 10, 0">
-                <WrapPanel Margin="10" Height="70">
-                    <TextBlock Text="* Пароль должен содержать минимум 8 символов." />
-                    <TextBlock Text="* Email должен быть в формате name@mail.com." Margin="0, 10, 0, 0"/>
-                    <TextBlock Text="* Все поля обязательны." Margin="10, 10, 0, 0"/>
-                </WrapPanel>
-            </Border>
+            <WrapPanel Grid.Row="1" Grid.ColumnSpan="2" Background="LightGray" Margin="10" Height="100">
+                <TextBlock Text="* Пароль должен содержать минимум 8 символов." Margin="10, 10, 0, 0"/>
+                <TextBlock Text="* Email должен быть в формате name@mail.com." Margin="10, 10, 0, 0"/>
+                <TextBlock Text="* Все поля обязательны." Margin="10, 10, 0, 0"/>
+            </WrapPanel>
 
             <!-- Кнопки -->
             <StackPanel Grid.Row="2" Grid.ColumnSpan="2" Orientation="Horizontal"
-                    HorizontalAlignment="Right" Margin="0,10,0,0">
+                    HorizontalAlignment="Right" Margin="0, 0, 0, 100">
                 <Button Content="Зарегистрироваться" Width="150" Height="20"/>
                 <Button Content="Отмена" Width="100" Height="20" Margin="10"/>
             </StackPanel>
+            
+            <!-- Статус-бар -->
+            <DockPanel Grid.Row="2" Grid.ColumnSpan="2" Background="Gray" Height="30">
+                <TextBlock Text="Готово" VerticalAlignment="Center" Margin="10, 0, 0, 0"/>
+            </DockPanel>
+            
         </Grid>
-    </DockPanel>
+    </Grid>
 </Window>
